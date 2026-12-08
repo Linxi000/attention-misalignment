@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 28" width="280" height="28" role="img" aria-label="#1 Paper of the Day — Hugging Face Daily Papers">
+  <defs>
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E170A"/>
+      <stop offset="52%" stop-color="#2B1F0B"/>
+      <stop offset="100%" stop-color="#17162A"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="35%" stop-color="#FEF08A"/>
+      <stop offset="68%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="goldChip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="55%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FEF08A" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FEF08A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="1" y="1" width="278" height="26" rx="13"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Pill (exact 28px height to align with for-the-badge row) -->
+  <rect x="1" y="1" width="278" height="26" rx="13" fill="url(#pillBg)" stroke="url(#goldBorder)" stroke-width="1.35"/>
+
+  <!-- Subtle animated golden shimmer -->
+  <g clip-path="url(#pillClip)">
+    <rect x="-90" y="0" width="90" height="28" fill="url(#shimmerGrad)" transform="skewX(-20)">
+      <animate attributeName="x" values="-100;380" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Crisp Golden Trophy Icon -->
+  <circle cx="16.5" cy="14" r="9.2" fill="#2F2109" stroke="#FBBF24" stroke-width="1"/>
+  <path d="M13 9.4 H20 V12.5 C20 14.5 18.5 15.9 16.5 15.9 C14.5 15.9 13 14.5 13 12.5 Z" fill="url(#goldChip)"/>
+  <path d="M13 10.4 H11.3 C11.3 12.4 12.1 13.5 13.4 13.7" fill="none" stroke="#FCD34D" stroke-width="1.1" stroke-linecap="round"/>
+  <path d="M20 10.4 H21.7 C21.7 12.4 20.9 13.5 19.6 13.7" fill="none" stroke="#FCD34D" stroke-width="1.1" stroke-linecap="round"/>
+  <rect x="15.7" y="15.7" width="1.6" height="2.1" fill="#F59E0B"/>
+  <rect x="13.6" y="17.6" width="5.8" height="1.5" rx="0.75" fill="#FDE047"/>
+
+  <!-- Gold #1 Chip -->
+  <rect x="30.5" y="5.5" width="26" height="17" rx="8.5" fill="url(#goldChip)"/>
+  <text x="43.5" y="17.8" text-anchor="middle" fill="#1C1304" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="900" letter-spacing="-0.2">#1</text>
+
+  <!-- Main Label -->
+  <text x="63" y="18.1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="-0.1">
+    <tspan fill="#FEF08A">Paper of the Day</tspan>
+    <tspan fill="#94A3B8" font-weight="500"> · </tspan>
+    <tspan fill="#FFFFFF">Hugging Face</tspan>
+  </text>
+
+  <!-- Subtle Right Arrow -->
+  <circle cx="263.5" cy="14" r="7.5" fill="#FBBF24" fill-opacity="0.18" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="0.9"/>
+  <path d="M261.3 16.2 L265.7 11.8 M262.3 11.8 H265.7 V15.2" fill="none" stroke="#FDE68A" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
